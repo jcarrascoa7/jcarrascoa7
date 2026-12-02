@@ -15,7 +15,7 @@
 
 Software engineer with an **MSc in Artificial Intelligence and Immersive Experiences** from the Pontifical Catholic University of Chile (PUC).
 
-- 💼 Software Engineer at **[Neat Pagos](https://www.neatpagos.com/)**; before that at **[Buk](https://www.buk.cl/)** and **[Buda.com](https://www.buda.com/)**.
+- 💼 Software Engineer / Growth Engineer at **[Neat Pagos](https://www.neatpagos.com/)**; before that at **[Buk](https://www.buk.cl/)** and **[Buda.com](https://www.buda.com/)**.
 - 🥽 Frontend, backend and XR developer at EVILAB, an R&D lab at [CIPYCS](https://www.cipycs.cl/).
 - 🔬 Researched and built new VR tools for [SEIS-Lab](http://www.seislab.cl/).
 
